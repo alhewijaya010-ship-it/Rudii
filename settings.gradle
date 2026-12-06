@@ -1,0 +1,2 @@
+rootProject.name = "RUDII"
+include ':app'
